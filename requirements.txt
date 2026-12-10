@@ -1,0 +1,6 @@
+requests
+schedule
+winotify
+pywin32
+pygame
+pillow

@@ -1,0 +1,12 @@
+# 运行时生成的文件，不用上传
+memory.json
+schedule.json
+reminder.log
+reminder_state.json
+reminder.stop
+pet_state.json
+__pycache__/
+
+# env.py 里会填你的 API Key，永远不要提交到 GitHub！
+# 别人克隆后，把 env_example.py 复制一份重命名为 env.py 再填 Key
+env.py
